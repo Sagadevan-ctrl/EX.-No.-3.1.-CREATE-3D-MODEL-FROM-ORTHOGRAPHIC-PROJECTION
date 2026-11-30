@@ -41,6 +41,7 @@ To create a 3D model from given orthographic projection.
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
-https://github.com/Sagadevan-ctrl/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/main/README.md
+<img width="996" height="706" alt="Screenshot 2026-11-28 225845" src="https://github.com/user-attachments/assets/c8590af3-77ec-414a-bc44-51eea45fe0a8" />
+
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
